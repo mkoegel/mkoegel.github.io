@@ -16,3 +16,9 @@ a {
 .icons-social a svg path{
 	fill: #f3eff5;
 }
+
+footer {
+	padding: 15px 30px;
+	background: #43A047;
+	color: #f3eff5;
+}
